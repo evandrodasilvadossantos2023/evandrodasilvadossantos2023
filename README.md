@@ -79,6 +79,16 @@ Compara Random Forest, SVM e rede neural convolucional na classificação de oit
 |---|---|
 | [i-Cida: aprendizado de máquina na pulverização agrícola](https://github.com/evandrosantos-codes/icida-aprendizado-maquina-pulverizacao) | Código da dissertação (PPGTCA/UTFPR, 2023): modelos em sistema embarcado para apoiar a aplicação de defensivos agrícolas. [Ler a dissertação](https://repositorio.utfpr.edu.br/srv-riut-s01/api/core/bitstreams/4e647d45-c7da-47de-8165-ee1559d5081c/content). |
 
+## 📚 Educação e pesquisa
+
+### 📑 [Acervus](https://github.com/evandrosantos-codes/acervus)
+
+Pesquisa artigos, teses e dissertações em várias bases abertas e baixa os PDFs públicos organizados por idioma.
+
+`Python` `PySide6` `requests` `BeautifulSoup`
+
+[![Download](https://img.shields.io/badge/download-Windows%20%7C%20Linux%20%7C%20macOS-2ea44f)](https://github.com/evandrosantos-codes/acervus#download)
+
 ## 🧰 Programas diversos
 
 ### 🖱️ [ClickFix](https://github.com/evandrosantos-codes/clickfix-mouse-macos)
