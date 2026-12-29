@@ -58,10 +58,10 @@ Compara Random Forest, SVM e rede neural convolucional na classificação de oit
 
 | Nível | Curso | Instituição |
 |---|---|---|
-| Mestrado (2023) | Tecnologias Computacionais para o Agronegócio | UTFPR |
-| Graduação (2016) | Ciência da Computação | Anhanguera |
-| Graduação (em andamento) | Biomedicina | ETEP |
-| Graduação (em andamento) | Matemática | Faveni |
+| Mestrado (2023) | Tecnologias Computacionais para o Agronegócio |
+| Graduação (2016) | Ciência da Computação |
+| Graduação (em andamento) | Biomedicina | 
+| Graduação (em andamento) | Matemática | 
 
 **Especializações:** Inteligência Artificial · Hematologia · Imunologia Clínica · Microbiologia Avançada · Sistemas de Informação · Gerenciamento de Projetos de TI · Análise de Sistemas e Telecomunicações · Docência Superior · Política e Sociedade · Direito Administrativo · Direito Constitucional
 
@@ -77,7 +77,6 @@ Disciplinas ministradas: Inteligência Artificial · Sistemas Inteligentes · Te
 - *Representação de Conhecimento e Sistemas Baseados em Conhecimento: Lógica, Ontologias e Inferência* (2026)
 - *Aprendizado de Máquina: Paradigmas, Modelos e Decisões* (2026)
 - *Introdução à Organização de Computadores* (2021)
-- *Diálogos Platônicos* (2021)
 
 Também sou autor ou coautor de capítulos de livros e de trabalhos em anais de congressos, entre eles revisões sistemáticas sobre sistemas inteligentes e redes neurais na agricultura. A lista completa está no [Lattes](http://lattes.cnpq.br/1927815375592105).
 
