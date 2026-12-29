@@ -1,6 +1,6 @@
 # Evandro Santos
 
-**Mestre em Tecnologias Computacionais para o Agronegócio · Bacharel em Ciência da Computação**
+**Mestre em Tecnologias Computacionais para o Agronegócio · Bacharel em Ciência da Computação · Especialista em Imunologia Clínica · Especialista em Hematologia · Especialista em Microbiologia Avançada · Especialista em Inteligência Artificial · Especialista em Direito Administrativo · Especialista em Sistema da Informação · Especialista em Direito Constitucional · Especialista em Gerenciamento de Projeto – TI · MBA em Análise de Sistemas e Telecomunicações · Especialista em Docência Superior · Especialista em Política e Sociedade**
 
 [![Currículo Lattes](https://img.shields.io/badge/Curr%C3%ADculo-Lattes-1f5aa6)](http://lattes.cnpq.br/1927815375592105)
 
