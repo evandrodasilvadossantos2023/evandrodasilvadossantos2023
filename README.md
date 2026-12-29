@@ -36,7 +36,7 @@
 
 ## Sobre
 
-Atuo em pesquisa, desenvolvimento e docência em Computação, com aplicações em saúde e no agronegócio. No mestrado (UTFPR, bolsa CAPES), pesquisei aprendizado de máquina em sistemas embarcados para apoiar a aplicação de defensivos agrícolas.
+Atuo em pesquisa, desenvolvimento e docência em Computação. 
 
 **Interesses de pesquisa:** Inteligência Artificial · Aprendizado de Máquina · Bioinformática · Sistemas Embarcados · Internet das Coisas · Engenharia de Software
 
