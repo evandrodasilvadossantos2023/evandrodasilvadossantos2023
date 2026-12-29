@@ -17,8 +17,10 @@
 - Pós-Graduação em Microbiologia Avançada;
 - Pós-Graduação em Política e Sociedade;
 - Pós-Graduação em Sistema da Informação;
+  
 
 [![Currículo Lattes](https://img.shields.io/badge/Curr%C3%ADculo-Lattes-1f5aa6)](http://lattes.cnpq.br/1927815375592105)
+
 
 [![Arduino](https://img.shields.io/badge/Arduino-00878F?logo=arduino&logoColor=white)](https://www.arduino.cc)
 [![Biopython](https://img.shields.io/badge/Biopython-3776AB?logo=python&logoColor=white)](https://biopython.org)
