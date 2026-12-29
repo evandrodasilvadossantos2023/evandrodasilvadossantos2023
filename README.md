@@ -1,4 +1,4 @@
-# Evandro da Silva dos Santos
+# Evandro Santos
 
 **Professor Substituto na UTFPR · Mestre em Tecnologias Computacionais para o Agronegócio · Bacharel em Ciência da Computação**
 
