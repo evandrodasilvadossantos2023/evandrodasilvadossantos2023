@@ -40,8 +40,6 @@ Atuo em pesquisa, desenvolvimento e docência em Computação, com aplicações 
 
 **Interesses de pesquisa:** Inteligência Artificial · Aprendizado de Máquina · Bioinformática · Sistemas Embarcados · Internet das Coisas · Engenharia de Software
 
-Aqui estão programas de código aberto sobre hematologia, microbiologia e aprendizado de máquina, com código, documentação e versões prontas para instalar ou executar.
-
 ## Saúde
 
 ### 🔬 [Gerador de Lâminas Hematológicas Sintéticas](https://github.com/evandrosantos-codes/gerador-laminas-hematologicas)
