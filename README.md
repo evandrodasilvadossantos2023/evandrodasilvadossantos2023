@@ -1,6 +1,6 @@
 # Evandro Santos
 
-**Professor Substituto na UTFPR · Mestre em Tecnologias Computacionais para o Agronegócio · Bacharel em Ciência da Computação**
+** Mestre em Tecnologias Computacionais para o Agronegócio · Bacharel em Ciência da Computação**
 
 [![Currículo Lattes](https://img.shields.io/badge/Curr%C3%ADculo-Lattes-1f5aa6)](http://lattes.cnpq.br/1927815375592105)
 
