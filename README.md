@@ -17,7 +17,7 @@ Atuo em pesquisa, desenvolvimento e docência em Computação, com aplicações 
 
 Aqui estão programas de código aberto sobre hematologia, microbiologia e aprendizado de máquina, com código, documentação e versões prontas para instalar ou executar.
 
-## Projetos em destaque · Saúde
+## Saúde
 
 ### 🔬 [Gerador de Lâminas Hematológicas Sintéticas](https://github.com/evandrosantos-codes/gerador-laminas-hematologicas)
 
@@ -56,30 +56,3 @@ Compara Random Forest, SVM e rede neural convolucional na classificação de oit
 |---|---|
 | [i-Cida: aprendizado de máquina na pulverização agrícola](https://github.com/evandrosantos-codes/icida-aprendizado-maquina-pulverizacao) | Código da dissertação (PPGTCA/UTFPR, 2023): modelos em sistema embarcado para apoiar a aplicação de defensivos agrícolas. [Ler a dissertação](https://repositorio.utfpr.edu.br/srv-riut-s01/api/core/bitstreams/4e647d45-c7da-47de-8165-ee1559d5081c/content). |
 
-## Formação
-
-| Nível | Curso | Instituição |
-|---|---|---|
-| Mestrado (2023) | Tecnologias Computacionais para o Agronegócio |
-| Graduação (2016) | Ciência da Computação |
-| Graduação (em andamento) | Biomedicina | 
-| Graduação (em andamento) | Matemática | 
-
-**Especializações:** Inteligência Artificial · Hematologia · Imunologia Clínica · Microbiologia Avançada · Sistemas de Informação · Gerenciamento de Projetos de TI · Análise de Sistemas e Telecomunicações · Docência Superior · Política e Sociedade · Direito Administrativo · Direito Constitucional
-
-## Docência
-
-Professor do Magistério Superior Substituto na **UTFPR** (2022–2024 e desde 2026).
-
-Disciplinas ministradas: Inteligência Artificial · Sistemas Inteligentes · Teoria da Computação · Arquitetura e Organização de Computadores · Computação Gráfica · Algoritmos e Estruturas de Dados · Engenharia de Requisitos · Qualidade de Software · Segurança da Informação · Redes Sem Fio
-
-## Publicações
-
-**Livros**
-- *Representação de Conhecimento e Sistemas Baseados em Conhecimento: Lógica, Ontologias e Inferência* (2026)
-- *Aprendizado de Máquina: Paradigmas, Modelos e Decisões* (2026)
-- *Introdução à Organização de Computadores* (2021)
-
-Também sou autor ou coautor de capítulos de livros e de trabalhos em anais de congressos, entre eles revisões sistemáticas sobre sistemas inteligentes e redes neurais na agricultura. A lista completa está no [Lattes](http://lattes.cnpq.br/1927815375592105).
-
-**Reconhecimentos:** Melhor Trabalho em Ciências Agrárias (2022) e Menção Honrosa (2021), no Congresso Brasileiro Interdisciplinar em Ciência e Tecnologia.
