@@ -48,9 +48,9 @@ Compara Random Forest, SVM e rede neural convolucional na classificação de oit
 
 > Os programas da área da saúde têm finalidade acadêmica e não devem ser usados para diagnóstico.
 
-## Informática
+## 💻 Informática
 
-### Mestrado
+### 🎓 Mestrado
 
 | Projeto | Descrição |
 |---|---|
