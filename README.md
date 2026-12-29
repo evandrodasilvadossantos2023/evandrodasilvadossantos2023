@@ -33,6 +33,14 @@
 [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org)
 [![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org)
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org)
+[![PySide6](https://img.shields.io/badge/PySide6-41CD52?logo=qt&logoColor=white)](https://doc.qt.io/qtforpython-6/)
+[![Requests](https://img.shields.io/badge/Requests-2CA5E0?logo=python&logoColor=white)](https://requests.readthedocs.io)
+[![Beautiful Soup](https://img.shields.io/badge/Beautiful%20Soup-43853D?logo=python&logoColor=white)](https://www.crummy.com/software/BeautifulSoup/)
+[![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?logo=python&logoColor=white)](https://matplotlib.org)
+[![fpdf2](https://img.shields.io/badge/fpdf2-B30B00?logo=adobeacrobatreader&logoColor=white)](https://py-pdf.github.io/fpdf2/)
+[![micromlgen](https://img.shields.io/badge/micromlgen-6e7781?logo=python&logoColor=white)](https://github.com/eloquentarduino/micromlgen)
+[![Swift](https://img.shields.io/badge/Swift-F05138?logo=swift&logoColor=white)](https://www.swift.org)
+[![SwiftUI](https://img.shields.io/badge/SwiftUI-0071E3?logo=swift&logoColor=white)](https://developer.apple.com/xcode/swiftui/)
 
 ## Sobre
 
@@ -49,7 +57,9 @@ Desenha campos microscópicos de sangue periférico a partir de 31 perfis hemato
 `Python` `PyQt6` `NumPy` `Pillow`
 
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25729661-1682D4)](https://doi.org/10.5281/zenodo.25729661)
+[![Versão](https://img.shields.io/github/v/release/evandrosantos-codes/gerador-laminas-hematologicas?label=vers%C3%A3o&color=d5333b)](https://github.com/evandrosantos-codes/gerador-laminas-hematologicas/releases/latest)
 [![Download](https://img.shields.io/badge/download-Windows%20%7C%20Linux%20%7C%20macOS-2ea44f)](https://github.com/evandrosantos-codes/gerador-laminas-hematologicas#download)
+[![Última atualização](https://img.shields.io/github/last-commit/evandrosantos-codes/gerador-laminas-hematologicas?label=atualizado)](https://github.com/evandrosantos-codes/gerador-laminas-hematologicas/commits/main)
 
 ### 🧬 [GenPath](https://github.com/evandrosantos-codes/genpath-identificador-patogenos-16s)
 
@@ -58,7 +68,9 @@ Identifica bactérias comparando sequências do gene 16S rRNA com um banco local
 `Python` `Biopython` `PyQt6`
 
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25729685-1682D4)](https://doi.org/10.5281/zenodo.25729685)
+[![Versão](https://img.shields.io/github/v/release/evandrosantos-codes/genpath-identificador-patogenos-16s?label=vers%C3%A3o&color=d5333b)](https://github.com/evandrosantos-codes/genpath-identificador-patogenos-16s/releases/latest)
 [![Download](https://img.shields.io/badge/download-Windows%20%7C%20Linux%20%7C%20macOS-2ea44f)](https://github.com/evandrosantos-codes/genpath-identificador-patogenos-16s/releases/latest)
+[![Última atualização](https://img.shields.io/github/last-commit/evandrosantos-codes/genpath-identificador-patogenos-16s?label=atualizado)](https://github.com/evandrosantos-codes/genpath-identificador-patogenos-16s/commits/main)
 
 ### 🩸 [BloodLab](https://github.com/evandrosantos-codes/bloodlab-classificacao-celulas-sanguineas)
 
@@ -67,7 +79,9 @@ Compara Random Forest, SVM e rede neural convolucional na classificação de oit
 `Python` `PyTorch` `scikit-learn` `PyQt6`
 
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25730755-1682D4)](https://doi.org/10.5281/zenodo.25730755)
+[![Versão](https://img.shields.io/github/v/release/evandrosantos-codes/bloodlab-classificacao-celulas-sanguineas?label=vers%C3%A3o&color=d5333b)](https://github.com/evandrosantos-codes/bloodlab-classificacao-celulas-sanguineas/releases/latest)
 [![Download](https://img.shields.io/badge/download-Windows%20%7C%20Linux%20%7C%20macOS-2ea44f)](https://github.com/evandrosantos-codes/bloodlab-classificacao-celulas-sanguineas/releases/latest)
+[![Última atualização](https://img.shields.io/github/last-commit/evandrosantos-codes/bloodlab-classificacao-celulas-sanguineas?label=atualizado)](https://github.com/evandrosantos-codes/bloodlab-classificacao-celulas-sanguineas/commits/main)
 
 > Os programas da área da saúde têm finalidade acadêmica e não devem ser usados para diagnóstico.
 
@@ -87,7 +101,9 @@ Pesquisa artigos, teses e dissertações em várias bases abertas e baixa os PDF
 
 `Python` `PySide6` `requests` `BeautifulSoup`
 
+[![Versão](https://img.shields.io/github/v/release/evandrosantos-codes/acervus?label=vers%C3%A3o&color=d5333b)](https://github.com/evandrosantos-codes/acervus/releases/latest)
 [![Download](https://img.shields.io/badge/download-Windows%20%7C%20Linux%20%7C%20macOS-2ea44f)](https://github.com/evandrosantos-codes/acervus#download)
+[![Última atualização](https://img.shields.io/github/last-commit/evandrosantos-codes/acervus?label=atualizado)](https://github.com/evandrosantos-codes/acervus/commits/main)
 
 ## 🧰 Programas diversos
 
@@ -97,6 +113,7 @@ Secondary click on the right side of the wired Apple Mouse on macOS
 
 `Swift` `SwiftUI` `IOKit`
 
-[![Download](https://img.shields.io/badge/download-macOS%20(Intel)-2ea44f)](https://github.com/evandrosantos-codes/clickfix-mouse-macos#download-e-instalação)
+[![Download](https://img.shields.io/badge/download-macOS%20(Intel)-2ea44f)](https://github.com/evandrosantos-codes/clickfix-mouse-macos#download-and-installation)
+[![Última atualização](https://img.shields.io/github/last-commit/evandrosantos-codes/clickfix-mouse-macos?label=atualizado)](https://github.com/evandrosantos-codes/clickfix-mouse-macos/commits/main)
 
 </div>
