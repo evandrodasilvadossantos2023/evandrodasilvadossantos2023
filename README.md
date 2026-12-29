@@ -1,17 +1,17 @@
 # Evandro Santos
 
 **Bacharel em Ciência da Computação e Mestre em Tecnologias Computacionais para o Agronegócio (PPGTCA-UTFPR).**
-- Pós-Graduação em Imunologia Clínica
-- Pós-Graduação em Hematologia
-- Pós-Graduação em Microbiologia Avançada
-- Pós-Graduação em Inteligência Artificial
-- Pós-Graduação em Direito Administrativo
-- Pós-Graduação em Sistema da Informação
-- Pós-Graduação em Direito Constitucional
-- Pós-Graduação em Gerenciamento de Projeto – TI
-- MBA em Análise de Sistemas e Telecomunicações
-- Pós-Graduação em Docência Superior
-- Pós-Graduação em Política e Sociedade**
+- Pós-Graduação em Imunologia Clínica;
+- Pós-Graduação em Hematologia;
+- Pós-Graduação em Microbiologia Avançada;
+- Pós-Graduação em Inteligência Artificial;
+- Pós-Graduação em Direito Administrativo;
+- Pós-Graduação em Sistema da Informação;
+- Pós-Graduação em Direito Constitucional;
+- Pós-Graduação em Gerenciamento de Projeto – TI;
+- MBA em Análise de Sistemas e Telecomunicações;
+- Pós-Graduação em Docência Superior;
+- Pós-Graduação em Política e Sociedade**;
 
 [![Currículo Lattes](https://img.shields.io/badge/Curr%C3%ADculo-Lattes-1f5aa6)](http://lattes.cnpq.br/1927815375592105)
 
