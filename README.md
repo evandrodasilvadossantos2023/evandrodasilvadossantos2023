@@ -3,7 +3,8 @@
 <div align="justify">
 
 **Mestre em Tecnologias Computacionais para o Agronegócio (PPGTCA-UTFPR).**
-**Bacharel em Ciência da Computação** 
+
+**Bacharel em Ciência da Computação.**
 
 - MBA em Análise de Sistemas e Telecomunicações;
 - Pós-Graduação em Direito Administrativo;
