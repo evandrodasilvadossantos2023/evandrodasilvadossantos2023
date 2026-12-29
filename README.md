@@ -2,7 +2,7 @@
 
 <div align="justify">
 
-**Mestre em Tecnologias Computacionais para o Agronegócio (PPGTCA-UTFPR).**
+**Mestre em Tecnologias Computacionais para o Agronegócio (PPGTCA-UTFPR-MD).**
 
 **Bacharel em Ciência da Computação, Biomedicina (em andamento) e Matemática (em andamento).**
 
