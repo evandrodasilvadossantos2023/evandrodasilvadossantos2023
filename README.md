@@ -1,6 +1,6 @@
 # Evandro Santos
 
-**Bacharel em Ciência da Computação e Mestre em Tecnologias Computacionais para o Agronegócio (PPGTCA-UTFPR).
+**Bacharel em Ciência da Computação e Mestre em Tecnologias Computacionais para o Agronegócio (PPGTCA-UTFPR).**
 - Pós-Graduação em Imunologia Clínica
 - Pós-Graduação em Hematologia
 - Pós-Graduação em Microbiologia Avançada
