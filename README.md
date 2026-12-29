@@ -1,5 +1,7 @@
 # Evandro Santos
 
+<div align="justify">
+
 **Mestre em Tecnologias Computacionais para o Agronegócio · Bacharel em Ciência da Computação · Pós-Graduação em Imunologia Clínica · Pós-Graduação em Hematologia · Pós-Graduação em Microbiologia Avançada · Pós-Graduação em Inteligência Artificial · Pós-Graduação em Direito Administrativo · Pós-Graduação em Sistema da Informação · Pós-Graduação em Direito Constitucional · Pós-Graduação em Gerenciamento de Projeto – TI · MBA em Análise de Sistemas e Telecomunicações · Pós-Graduação em Docência Superior · Pós-Graduação em Política e Sociedade**
 
 [![Currículo Lattes](https://img.shields.io/badge/Curr%C3%ADculo-Lattes-1f5aa6)](http://lattes.cnpq.br/1927815375592105)
@@ -8,6 +10,7 @@
 ![PyQt6](https://img.shields.io/badge/PyQt6-41CD52?logo=qt&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white)
 
 ## Sobre
 
@@ -56,3 +59,4 @@ Compara Random Forest, SVM e rede neural convolucional na classificação de oit
 |---|---|
 | [i-Cida: aprendizado de máquina na pulverização agrícola](https://github.com/evandrosantos-codes/icida-aprendizado-maquina-pulverizacao) | Código da dissertação (PPGTCA/UTFPR, 2023): modelos em sistema embarcado para apoiar a aplicação de defensivos agrícolas. [Ler a dissertação](https://repositorio.utfpr.edu.br/srv-riut-s01/api/core/bitstreams/4e647d45-c7da-47de-8165-ee1559d5081c/content). |
 
+</div>
