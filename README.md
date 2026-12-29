@@ -19,32 +19,32 @@ Aqui estão programas de código aberto sobre hematologia, microbiologia e apren
 
 ## Projetos em destaque · Saúde
 
-### 🔬 [Gerador de Lâminas Hematológicas Sintéticas](https://github.com/evandrodasilvadossantos2023/gerador-laminas-hematologicas)
+### 🔬 [Gerador de Lâminas Hematológicas Sintéticas](https://github.com/evandrosantos-cods/gerador-laminas-hematologicas)
 
 Desenha campos microscópicos de sangue periférico a partir de 31 perfis hematológicos, para ensino e pesquisa.
 
 `Python` `PyQt6` `NumPy` `Pillow`
 
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25729661-1682D4)](https://doi.org/10.5281/zenodo.25729661)
-[![Download](https://img.shields.io/badge/download-Windows%20%7C%20Linux%20%7C%20macOS-2ea44f)](https://github.com/evandrodasilvadossantos2023/gerador-laminas-hematologicas#download)
+[![Download](https://img.shields.io/badge/download-Windows%20%7C%20Linux%20%7C%20macOS-2ea44f)](https://github.com/evandrosantos-cods/gerador-laminas-hematologicas#download)
 
-### 🧬 [GenPath](https://github.com/evandrodasilvadossantos2023/genpath-identificador-patogenos-16s)
+### 🧬 [GenPath](https://github.com/evandrosantos-cods/genpath-identificador-patogenos-16s)
 
 Identifica bactérias comparando sequências do gene 16S rRNA com um banco local de referências e gera laudo em PDF.
 
 `Python` `Biopython` `PyQt6`
 
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25729685-1682D4)](https://doi.org/10.5281/zenodo.25729685)
-[![Download](https://img.shields.io/badge/download-Windows%20%7C%20Linux%20%7C%20macOS-2ea44f)](https://github.com/evandrodasilvadossantos2023/genpath-identificador-patogenos-16s/releases/latest)
+[![Download](https://img.shields.io/badge/download-Windows%20%7C%20Linux%20%7C%20macOS-2ea44f)](https://github.com/evandrosantos-cods/genpath-identificador-patogenos-16s/releases/latest)
 
-### 🩸 [BloodLab](https://github.com/evandrodasilvadossantos2023/bloodlab-classificacao-celulas-sanguineas)
+### 🩸 [BloodLab](https://github.com/evandrosantos-cods/bloodlab-classificacao-celulas-sanguineas)
 
 Compara Random Forest, SVM e rede neural convolucional na classificação de oito tipos de células sanguíneas (BloodMNIST).
 
 `Python` `PyTorch` `scikit-learn` `PyQt6`
 
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25730755-1682D4)](https://doi.org/10.5281/zenodo.25730755)
-[![Download](https://img.shields.io/badge/download-Windows%20%7C%20Linux%20%7C%20macOS-2ea44f)](https://github.com/evandrodasilvadossantos2023/bloodlab-classificacao-celulas-sanguineas/releases/latest)
+[![Download](https://img.shields.io/badge/download-Windows%20%7C%20Linux%20%7C%20macOS-2ea44f)](https://github.com/evandrosantos-cods/bloodlab-classificacao-celulas-sanguineas/releases/latest)
 
 > Os programas da área da saúde têm finalidade acadêmica e não devem ser usados para diagnóstico.
 
@@ -52,7 +52,7 @@ Compara Random Forest, SVM e rede neural convolucional na classificação de oit
 
 | Projeto | Descrição |
 |---|---|
-| [ProjetoUTFPR2023](https://github.com/evandrodasilvadossantos2023/ProjetoUTFPR2023) | Arquivos do projeto de mestrado. |
+| [ProjetoUTFPR2023](https://github.com/evandrosantos-cods/ProjetoUTFPR2023) | Arquivos do projeto de mestrado. |
 
 ## Formação
 
