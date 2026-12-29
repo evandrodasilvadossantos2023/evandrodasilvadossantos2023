@@ -85,7 +85,7 @@ Compara Random Forest, SVM e rede neural convolucional na classificação de oit
 
 ### 🖱️ [ClickFix](https://github.com/evandrosantos-codes/clickfix-mouse-macos)
 
-Ativa e mantém o clique secundário no lado direito do Apple Mouse com fio no macOS.
+ > Secondary click on the right side of the wired Apple Mouse on macOS
 
 `Swift` `SwiftUI` `IOKit`
 
