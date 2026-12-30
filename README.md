@@ -10,7 +10,7 @@
 
 **Specializations:**
 <details>
-<summary>MBA and 11 postgraduate specializations:</summary>
+<summary>MBA and 10 postgraduate specializations:</summary>
 
 - MBA in Systems Analysis and Telecommunications;
 - Postgraduate specialization in Administrative Law;
@@ -27,6 +27,7 @@
 </details>
 
 [![Lattes CV](https://img.shields.io/badge/CV-Lattes-1f5aa6)](http://lattes.cnpq.br/1927815375592105)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0003--6978--953X-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0003-6978-953X)
 
 ## About
 
