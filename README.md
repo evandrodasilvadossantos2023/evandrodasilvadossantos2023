@@ -21,6 +21,11 @@
 
 [![Currículo Lattes](https://img.shields.io/badge/Curr%C3%ADculo-Lattes-1f5aa6)](http://lattes.cnpq.br/1927815375592105)
 
+## Sobre
+
+Atuo em pesquisa, desenvolvimento e docência em Computação. 
+
+**Interesses de pesquisa:** Inteligência Artificial · Aprendizado de Máquina · Bioinformática · Sistemas Embarcados · Internet das Coisas · Engenharia de Software
 
 [![Arduino](https://img.shields.io/badge/Arduino-00878F?logo=arduino&logoColor=white)](https://www.arduino.cc)
 [![Batch](https://img.shields.io/badge/Batch-4D4D4D)](https://learn.microsoft.com/windows-server/administration/windows-commands/windows-commands)
@@ -45,12 +50,6 @@
 [![Shell](https://img.shields.io/badge/Shell-4EAA25?logo=gnubash&logoColor=white)](https://www.gnu.org/software/bash/)
 [![Swift](https://img.shields.io/badge/Swift-F05138?logo=swift&logoColor=white)](https://www.swift.org)
 [![SwiftUI](https://img.shields.io/badge/SwiftUI-0071E3?logo=swift&logoColor=white)](https://developer.apple.com/xcode/swiftui/)
-
-## Sobre
-
-Atuo em pesquisa, desenvolvimento e docência em Computação. 
-
-**Interesses de pesquisa:** Inteligência Artificial · Aprendizado de Máquina · Bioinformática · Sistemas Embarcados · Internet das Coisas · Engenharia de Software
 
 ## 📚 Educação e pesquisa
 
