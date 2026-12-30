@@ -10,7 +10,7 @@
 
 **Especializações:**
 <details>
-<summary>MBA e 11 pós-graduações</summary>
+<summary>MBA e 11 pós-graduações:</summary>
 
 - MBA em Análise de Sistemas e Telecomunicações;
 - Pós-Graduação em Direito Administrativo;
