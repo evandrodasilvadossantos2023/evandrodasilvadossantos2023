@@ -8,6 +8,24 @@
 
 **Bachelor's degree in Computer Science; Biomedicine (in progress) and Mathematics (in progress).**
 
+**Specializations:**
+<details>
+<summary>MBA and 11 postgraduate specializations:</summary>
+
+- MBA in Systems Analysis and Telecommunications;
+- Postgraduate specialization in Administrative Law;
+- Postgraduate specialization in Advanced Microbiology;
+- Postgraduate specialization in Artificial Intelligence;
+- Postgraduate specialization in Clinical Immunology;
+- Postgraduate specialization in Constitutional Law;
+- Postgraduate specialization in Hematology;
+- Postgraduate specialization in Higher Education Teaching;
+- Postgraduate specialization in IT Project Management;
+- Postgraduate specialization in Information Systems;
+- Postgraduate specialization in Politics and Society.
+
+</details>
+
 [![Lattes CV](https://img.shields.io/badge/CV-Lattes-1f5aa6)](http://lattes.cnpq.br/1927815375592105)
 
 ## About
@@ -124,24 +142,5 @@ Secondary click on the right side of the wired Apple Mouse on macOS
 [![Shell](https://img.shields.io/badge/Shell-4EAA25?logo=gnubash&logoColor=white)](https://www.gnu.org/software/bash/)
 [![Swift](https://img.shields.io/badge/Swift-F05138?logo=swift&logoColor=white)](https://www.swift.org)
 [![SwiftUI](https://img.shields.io/badge/SwiftUI-0071E3?logo=swift&logoColor=white)](https://developer.apple.com/xcode/swiftui/)
-
-## 🎓 Specializations
-
-<details>
-<summary>MBA and 11 postgraduate specializations</summary>
-
-- MBA in Systems Analysis and Telecommunications;
-- Postgraduate specialization in Administrative Law;
-- Postgraduate specialization in Constitutional Law;
-- Postgraduate specialization in Higher Education Teaching;
-- Postgraduate specialization in IT Project Management;
-- Postgraduate specialization in Hematology;
-- Postgraduate specialization in Clinical Immunology;
-- Postgraduate specialization in Artificial Intelligence;
-- Postgraduate specialization in Advanced Microbiology;
-- Postgraduate specialization in Politics and Society;
-- Postgraduate specialization in Information Systems.
-
-</details>
 
 </div>
