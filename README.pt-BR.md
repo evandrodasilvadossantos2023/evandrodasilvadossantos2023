@@ -8,7 +8,7 @@
 
 **Bacharel em Ciência da Computação, Biomedicina (em andamento) e Matemática (em andamento).**
 
-🎓 Especializações
+- Especializações:
 
 <details>
 <summary>MBA e 11 pós-graduações</summary>
