@@ -52,6 +52,41 @@ Atuo em pesquisa, desenvolvimento e docência em Computação.
 
 **Interesses de pesquisa:** Inteligência Artificial · Aprendizado de Máquina · Bioinformática · Sistemas Embarcados · Internet das Coisas · Engenharia de Software
 
+## 📚 Educação e pesquisa
+
+### 📑 [Acervus](https://github.com/evandrosantos-codes/acervus)
+
+Pesquisa artigos, teses e dissertações em várias bases abertas e baixa os PDFs públicos organizados por idioma.
+
+[![Batch](https://img.shields.io/badge/Batch-4D4D4D)](https://learn.microsoft.com/windows-server/administration/windows-commands/windows-commands)
+[![Beautiful Soup](https://img.shields.io/badge/Beautiful%20Soup-43853D?logo=python&logoColor=white)](https://www.crummy.com/software/BeautifulSoup/)
+[![Download](https://img.shields.io/badge/download-Windows%20%7C%20Linux%20%7C%20macOS-2ea44f)](https://github.com/evandrosantos-codes/acervus#download)
+[![PySide6](https://img.shields.io/badge/PySide6-41CD52?logo=qt&logoColor=white)](https://doc.qt.io/qtforpython-6/)
+[![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org)
+[![Requests](https://img.shields.io/badge/Requests-2CA5E0?logo=python&logoColor=white)](https://requests.readthedocs.io)
+[![Shell](https://img.shields.io/badge/Shell-4EAA25?logo=gnubash&logoColor=white)](https://www.gnu.org/software/bash/)
+[![Última atualização](https://img.shields.io/github/last-commit/evandrosantos-codes/acervus?label=atualizado)](https://github.com/evandrosantos-codes/acervus/commits/main)
+[![Versão](https://img.shields.io/github/v/release/evandrosantos-codes/acervus?label=vers%C3%A3o&color=d5333b)](https://github.com/evandrosantos-codes/acervus/releases/latest)
+
+## 💻 Informática
+
+### 🎓 Mestrado
+
+| Projeto | Descrição |
+|---|---|
+| [i-Cida: aprendizado de máquina na pulverização agrícola](https://github.com/evandrosantos-codes/icida-aprendizado-maquina-pulverizacao) | Código da dissertação (PPGTCA/UTFPR, 2023): modelos em sistema embarcado para apoiar a aplicação de defensivos agrícolas. [Ler a dissertação](https://repositorio.utfpr.edu.br/srv-riut-s01/api/core/bitstreams/4e647d45-c7da-47de-8165-ee1559d5081c/content). |
+
+[![Arduino](https://img.shields.io/badge/Arduino-00878F?logo=arduino&logoColor=white)](https://www.arduino.cc)
+[![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white)](https://isocpp.org)
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)](https://html.spec.whatwg.org)
+[![micromlgen](https://img.shields.io/badge/micromlgen-6e7781?logo=python&logoColor=white)](https://github.com/eloquentarduino/micromlgen)
+[![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)](https://www.mysql.com)
+[![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)](https://numpy.org)
+[![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)](https://www.php.net)
+[![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org)
+[![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org)
+[![Última atualização](https://img.shields.io/github/last-commit/evandrosantos-codes/icida-aprendizado-maquina-pulverizacao?label=atualizado)](https://github.com/evandrosantos-codes/icida-aprendizado-maquina-pulverizacao/commits/main)
+
 ## Saúde
 
 ### 🔬 [Gerador de Lâminas Hematológicas Sintéticas](https://github.com/evandrosantos-codes/gerador-laminas-hematologicas)
@@ -95,41 +130,6 @@ Compara Random Forest, SVM e rede neural convolucional na classificação de oit
 [![Versão](https://img.shields.io/github/v/release/evandrosantos-codes/bloodlab-classificacao-celulas-sanguineas?label=vers%C3%A3o&color=d5333b)](https://github.com/evandrosantos-codes/bloodlab-classificacao-celulas-sanguineas/releases/latest)
 
 > Os programas da área da saúde têm finalidade acadêmica e não devem ser usados para diagnóstico.
-
-## 💻 Informática
-
-### 🎓 Mestrado
-
-| Projeto | Descrição |
-|---|---|
-| [i-Cida: aprendizado de máquina na pulverização agrícola](https://github.com/evandrosantos-codes/icida-aprendizado-maquina-pulverizacao) | Código da dissertação (PPGTCA/UTFPR, 2023): modelos em sistema embarcado para apoiar a aplicação de defensivos agrícolas. [Ler a dissertação](https://repositorio.utfpr.edu.br/srv-riut-s01/api/core/bitstreams/4e647d45-c7da-47de-8165-ee1559d5081c/content). |
-
-[![Arduino](https://img.shields.io/badge/Arduino-00878F?logo=arduino&logoColor=white)](https://www.arduino.cc)
-[![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white)](https://isocpp.org)
-[![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)](https://html.spec.whatwg.org)
-[![micromlgen](https://img.shields.io/badge/micromlgen-6e7781?logo=python&logoColor=white)](https://github.com/eloquentarduino/micromlgen)
-[![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)](https://www.mysql.com)
-[![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)](https://numpy.org)
-[![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)](https://www.php.net)
-[![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org)
-[![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org)
-[![Última atualização](https://img.shields.io/github/last-commit/evandrosantos-codes/icida-aprendizado-maquina-pulverizacao?label=atualizado)](https://github.com/evandrosantos-codes/icida-aprendizado-maquina-pulverizacao/commits/main)
-
-## 📚 Educação e pesquisa
-
-### 📑 [Acervus](https://github.com/evandrosantos-codes/acervus)
-
-Pesquisa artigos, teses e dissertações em várias bases abertas e baixa os PDFs públicos organizados por idioma.
-
-[![Batch](https://img.shields.io/badge/Batch-4D4D4D)](https://learn.microsoft.com/windows-server/administration/windows-commands/windows-commands)
-[![Beautiful Soup](https://img.shields.io/badge/Beautiful%20Soup-43853D?logo=python&logoColor=white)](https://www.crummy.com/software/BeautifulSoup/)
-[![Download](https://img.shields.io/badge/download-Windows%20%7C%20Linux%20%7C%20macOS-2ea44f)](https://github.com/evandrosantos-codes/acervus#download)
-[![PySide6](https://img.shields.io/badge/PySide6-41CD52?logo=qt&logoColor=white)](https://doc.qt.io/qtforpython-6/)
-[![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org)
-[![Requests](https://img.shields.io/badge/Requests-2CA5E0?logo=python&logoColor=white)](https://requests.readthedocs.io)
-[![Shell](https://img.shields.io/badge/Shell-4EAA25?logo=gnubash&logoColor=white)](https://www.gnu.org/software/bash/)
-[![Última atualização](https://img.shields.io/github/last-commit/evandrosantos-codes/acervus?label=atualizado)](https://github.com/evandrosantos-codes/acervus/commits/main)
-[![Versão](https://img.shields.io/github/v/release/evandrosantos-codes/acervus?label=vers%C3%A3o&color=d5333b)](https://github.com/evandrosantos-codes/acervus/releases/latest)
 
 ## 🧰 Programas diversos
 
