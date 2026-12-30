@@ -72,12 +72,12 @@ Searches articles, theses and dissertations across several open databases and do
 
 | Project | Description |
 |---|---|
-| [i-Cida: machine learning for crop spraying](https://github.com/evandrosantos-codes/icida-aprendizado-maquina-pulverizacao) | Code of my master's thesis (PPGTCA/UTFPR, 2023): models running on an embedded system to support pesticide application. [Read the thesis](https://repositorio.utfpr.edu.br/srv-riut-s01/api/core/bitstreams/4e647d45-c7da-47de-8165-ee1559d5081c/content) (in Portuguese). |
+| [i-Cida: machine learning for crop spraying](https://github.com/evandrosantos-codes/aprendizado-maquina-pulverizacao) | Code of my master's thesis (PPGTCA/UTFPR, 2023): models running on an embedded system to support pesticide application. [Read the thesis](https://repositorio.utfpr.edu.br/srv-riut-s01/api/core/bitstreams/4e647d45-c7da-47de-8165-ee1559d5081c/content) (in Portuguese). |
 
 [![Arduino](https://img.shields.io/badge/Arduino-00878F?logo=arduino&logoColor=white)](https://www.arduino.cc)
 [![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white)](https://isocpp.org)
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)](https://html.spec.whatwg.org)
-[![Last commit](https://img.shields.io/github/last-commit/evandrosantos-codes/icida-aprendizado-maquina-pulverizacao?label=updated)](https://github.com/evandrosantos-codes/icida-aprendizado-maquina-pulverizacao/commits/main)
+[![Last commit](https://img.shields.io/github/last-commit/evandrosantos-codes/aprendizado-maquina-pulverizacao?label=updated)](https://github.com/evandrosantos-codes/aprendizado-maquina-pulverizacao/commits/main)
 [![micromlgen](https://img.shields.io/badge/micromlgen-6e7781?logo=python&logoColor=white)](https://github.com/eloquentarduino/micromlgen)
 [![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)](https://www.mysql.com)
 [![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)](https://numpy.org)

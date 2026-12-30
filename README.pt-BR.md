@@ -74,7 +74,7 @@ Pesquisa artigos, teses e dissertações em várias bases abertas e baixa os PDF
 
 | Projeto | Descrição |
 |---|---|
-| [i-Cida: aprendizado de máquina na pulverização agrícola](https://github.com/evandrosantos-codes/icida-aprendizado-maquina-pulverizacao) | Código da dissertação (PPGTCA/UTFPR, 2023): modelos em sistema embarcado para apoiar a aplicação de defensivos agrícolas. [Ler a dissertação](https://repositorio.utfpr.edu.br/srv-riut-s01/api/core/bitstreams/4e647d45-c7da-47de-8165-ee1559d5081c/content). |
+| [i-Cida: aprendizado de máquina na pulverização agrícola](https://github.com/evandrosantos-codes/aprendizado-maquina-pulverizacao) | Código da dissertação (PPGTCA/UTFPR, 2023): modelos em sistema embarcado para apoiar a aplicação de defensivos agrícolas. [Ler a dissertação](https://repositorio.utfpr.edu.br/srv-riut-s01/api/core/bitstreams/4e647d45-c7da-47de-8165-ee1559d5081c/content). |
 
 [![Arduino](https://img.shields.io/badge/Arduino-00878F?logo=arduino&logoColor=white)](https://www.arduino.cc)
 [![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white)](https://isocpp.org)
@@ -85,7 +85,7 @@ Pesquisa artigos, teses e dissertações em várias bases abertas e baixa os PDF
 [![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)](https://www.php.net)
 [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org)
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org)
-[![Última atualização](https://img.shields.io/github/last-commit/evandrosantos-codes/icida-aprendizado-maquina-pulverizacao?label=atualizado)](https://github.com/evandrosantos-codes/icida-aprendizado-maquina-pulverizacao/commits/main)
+[![Última atualização](https://img.shields.io/github/last-commit/evandrosantos-codes/aprendizado-maquina-pulverizacao?label=atualizado)](https://github.com/evandrosantos-codes/aprendizado-maquina-pulverizacao/commits/main)
 
 ## 🧬 Bioinformática
 
