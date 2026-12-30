@@ -87,7 +87,7 @@ Pesquisa artigos, teses e dissertações em várias bases abertas e baixa os PDF
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org)
 [![Última atualização](https://img.shields.io/github/last-commit/evandrosantos-codes/icida-aprendizado-maquina-pulverizacao?label=atualizado)](https://github.com/evandrosantos-codes/icida-aprendizado-maquina-pulverizacao/commits/main)
 
-## Saúde
+## 🧬 Bioinformática
 
 ### 🔬 [Gerador de Lâminas Hematológicas Sintéticas](https://github.com/evandrosantos-codes/gerador-laminas-hematologicas)
 
@@ -129,7 +129,7 @@ Compara Random Forest, SVM e rede neural convolucional na classificação de oit
 [![Última atualização](https://img.shields.io/github/last-commit/evandrosantos-codes/bloodlab-classificacao-celulas-sanguineas?label=atualizado)](https://github.com/evandrosantos-codes/bloodlab-classificacao-celulas-sanguineas/commits/main)
 [![Versão](https://img.shields.io/github/v/release/evandrosantos-codes/bloodlab-classificacao-celulas-sanguineas?label=vers%C3%A3o&color=d5333b)](https://github.com/evandrosantos-codes/bloodlab-classificacao-celulas-sanguineas/releases/latest)
 
-> Os programas da área da saúde têm finalidade acadêmica e não devem ser usados para diagnóstico.
+> Os programas da área de bioinformática têm finalidade acadêmica e não devem ser usados para diagnóstico.
 
 ## 🧰 Programas diversos
 
