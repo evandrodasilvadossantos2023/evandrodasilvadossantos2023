@@ -10,7 +10,7 @@
 
 **Especializações:**
 <details>
-<summary>MBA e 11 pós-graduações:</summary>
+<summary>MBA e 10 pós-graduações:</summary>
 
 - MBA em Análise de Sistemas e Telecomunicações;
 - Pós-Graduação em Direito Administrativo;
@@ -27,6 +27,7 @@
 </details>
 
 [![Currículo Lattes](https://img.shields.io/badge/Curr%C3%ADculo-Lattes-1f5aa6)](http://lattes.cnpq.br/1927815375592105)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0003--6978--953X-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0003-6978-953X)
 
 ## Sobre
 
