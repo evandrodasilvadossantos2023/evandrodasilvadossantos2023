@@ -8,19 +8,6 @@
 
 **Bacharel em Ciência da Computação, Biomedicina (em andamento) e Matemática (em andamento).**
 
-- MBA em Análise de Sistemas e Telecomunicações;
-- Pós-Graduação em Direito Administrativo;
-- Pós-Graduação em Direito Constitucional;
-- Pós-Graduação em Docência Superior;
-- Pós-Graduação em Gerenciamento de Projeto – TI;
-- Pós-Graduação em Hematologia;
-- Pós-Graduação em Imunologia Clínica;
-- Pós-Graduação em Inteligência Artificial;
-- Pós-Graduação em Microbiologia Avançada;
-- Pós-Graduação em Política e Sociedade;
-- Pós-Graduação em Sistema da Informação.
-  
-
 [![Currículo Lattes](https://img.shields.io/badge/Curr%C3%ADculo-Lattes-1f5aa6)](http://lattes.cnpq.br/1927815375592105)
 
 ## Sobre
@@ -135,7 +122,7 @@ Compara Random Forest, SVM e rede neural convolucional na classificação de oit
 
 ### 🖱️ [ClickFix](https://github.com/evandrosantos-codes/clickfix-mouse-macos)
 
-Secondary click on the right side of the wired Apple Mouse on macOS
+Clique secundário no lado direito do mouse Apple com fio no macOS.
 
 [![Download](https://img.shields.io/badge/download-macOS%20(Intel)-2ea44f)](https://github.com/evandrosantos-codes/clickfix-mouse-macos#download-and-installation)
 [![IOKit](https://img.shields.io/badge/IOKit-555555?logo=apple&logoColor=white)](https://developer.apple.com/documentation/iokit)
@@ -143,5 +130,24 @@ Secondary click on the right side of the wired Apple Mouse on macOS
 [![Swift](https://img.shields.io/badge/Swift-F05138?logo=swift&logoColor=white)](https://www.swift.org)
 [![SwiftUI](https://img.shields.io/badge/SwiftUI-0071E3?logo=swift&logoColor=white)](https://developer.apple.com/xcode/swiftui/)
 [![Última atualização](https://img.shields.io/github/last-commit/evandrosantos-codes/clickfix-mouse-macos?label=atualizado)](https://github.com/evandrosantos-codes/clickfix-mouse-macos/commits/main)
+
+## 🎓 Especializações
+
+<details>
+<summary>MBA e 11 pós-graduações</summary>
+
+- MBA em Análise de Sistemas e Telecomunicações;
+- Pós-Graduação em Direito Administrativo;
+- Pós-Graduação em Direito Constitucional;
+- Pós-Graduação em Docência Superior;
+- Pós-Graduação em Gerenciamento de Projeto – TI;
+- Pós-Graduação em Hematologia;
+- Pós-Graduação em Imunologia Clínica;
+- Pós-Graduação em Inteligência Artificial;
+- Pós-Graduação em Microbiologia Avançada;
+- Pós-Graduação em Política e Sociedade;
+- Pós-Graduação em Sistema da Informação.
+
+</details>
 
 </div>
